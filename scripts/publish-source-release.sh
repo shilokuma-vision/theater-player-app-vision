@@ -162,11 +162,11 @@ This software uses code of [FFmpeg](https://ffmpeg.org) licensed under the [LGPL
 - \`$diff_file\`: the changes applied to FFmpeg to build it for visionOS (the same as \`scripts/ffmpeg/patches/\` in this tag)
 - \`build-ffmpeg.sh\`: how FFmpeg was built (the configure options). FFmpeg is built without GPL or nonfree components and statically linked into the app
 - \`dav1d-$dav1d_version.tar.xz\`: the dav1d $dav1d_version source distribution (BSD 2-Clause), unmodified from videolan.org
-- Source code (zip / tar.gz): the source code of this app (MIT License). You can replace FFmpeg and rebuild the app with it (see README)
+- Source code (zip / tar.gz): the source code of this app. The app is not open source (see LICENSE in this tag), but as the LGPL requires, you may use it to modify the app for your own use and rebuild it with a modified FFmpeg (see README)
 
 ---
 
-App Store に出した版（コミット $commit）のソースです。FFmpeg $ffmpeg_version（LGPL 2.1 以降）と dav1d $dav1d_version（BSD 2-Clause）の公式の配布物、FFmpeg に当てたパッチ（\`$diff_file\`）、FFmpeg の作り方（\`build-ffmpeg.sh\`）を添付しています。アプリのソース（MIT License）はタグの Source code です。
+App Store に出した版（コミット $commit）のソースです。FFmpeg $ffmpeg_version（LGPL 2.1 以降）と dav1d $dav1d_version（BSD 2-Clause）の公式の配布物、FFmpeg に当てたパッチ（\`$diff_file\`）、FFmpeg の作り方（\`build-ffmpeg.sh\`）を添付しています。アプリのソースはタグの Source code です（オープンソースではありませんが、LGPL に従い、自分のために改変して FFmpeg を差し替えて作り直せます。タグの LICENSE）。
 EOF
 
 step "公開する内容"
