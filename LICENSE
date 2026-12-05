@@ -1,21 +1,68 @@
-MIT License
+Copyright (c) 2026 Takumi Muraishi. All rights reserved.
 
-Copyright (c) 2024 Takumi Muraishi
+This repository is public so that its development history can be read, and so
+that the source code of the app can be obtained as required by the license of
+FFmpeg (see "FFmpeg and the LGPL" below). It is NOT open source, and except as
+stated below, no license is granted.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Except as permitted by applicable law, by the GitHub Terms of Service (viewing
+and forking this repository on GitHub) or by the section "FFmpeg and the LGPL"
+below, you may not copy, modify, merge, publish, distribute, sublicense, sell,
+or submit to any app store any part of this repository without prior written
+permission from the copyright holder. This applies to everything in the
+repository that the copyright holder owns, including:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+- the source code, project files, scripts and workflows
+- the 3D model of the theater and the scripts that build it
+- the logo and app icon
+- the App Store text, screenshots and creative assets
+- the documentation
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+The name and the icon of the app built from this repository identify that app.
+They may not be used to name, present or promote any other app or product.
+
+FFmpeg and the LGPL
+
+The app built from this repository is statically linked with FFmpeg, which is
+licensed under the GNU Lesser General Public License, version 2.1 or later
+(LGPL). As section 6 of the LGPL requires, the copyright holder grants every
+person who has received the app the following permissions, which this notice
+does not restrict:
+
+- to use the source code of the version of the app they received, as published
+  in this repository, to modify that version for their own use and to build it
+  for their own use, including with a modified version of FFmpeg
+- to reverse engineer the app for the purpose of debugging such modifications
+
+These permissions do not allow distributing the app, a modified version of the
+app or any part of this repository to others, or submitting any of them to an
+app store.
+
+Third-party materials
+
+Materials in this repository and in the app that belong to other owners stay
+under their own licenses. This notice does not change those licenses. They
+include:
+
+- FFmpeg (GNU Lesser General Public License, version 2.1 or later), which is
+  not stored in this repository but built from its source distribution by
+  scripts/build-ffmpeg.sh
+- the changes to FFmpeg in scripts/ffmpeg/patches/ and scripts/drc-test/, which
+  are modifications of FFmpeg and are licensed under the GNU Lesser General
+  Public License, version 2.1 or later
+- dav1d (BSD 2-Clause License), which is built in the same way as FFmpeg
+- the license texts in TheaterPlayer/Resources/Licenses/
+- Swift packages resolved by Xcode and the tools used to build the app
+
+Earlier revisions
+
+Revisions of this repository, and of the template repository it was created
+from, published before this notice was added on December 6, 2026 carried the
+MIT License. That license continues to apply to those revisions under its own
+terms, including the source code of Theater Player 1.0.0. It does not apply to
+anything added or changed in this revision or in any later one.
+
+THE CONTENTS OF THIS REPOSITORY ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE CONTENTS OF THIS
+REPOSITORY.
