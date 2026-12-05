@@ -2,10 +2,11 @@
 //  OpenSourceLicenses.swift
 //  TheaterPlayer
 //
-//  アプリに入れているオープンソースのソフトウェアと、そのライセンス（LGPL・BSD・MIT が求める表示）。
+//  アプリに入れているオープンソースのソフトウェアと、そのライセンス（LGPL・BSD が求める表示）。
 //  FFmpeg は LGPL 2.1 以降で、アプリに静的にリンクしている。利用者が FFmpeg を差し替えてアプリを作り直せるよう、
 //  版ごとの GitHub の Release で、この版のソース（アプリ・FFmpeg を作るスクリプトとパッチ）と、
-//  FFmpeg・dav1d のソースの配布物を配る（README の「リリース」）。
+//  FFmpeg・dav1d のソースの配布物を配る（README の「ライセンス」）。
+//  アプリ自身は All rights reserved（AppCopyright）なので、ここには入れない。作り直しの許可は LICENSE の「FFmpeg and the LGPL」。
 //
 
 import Foundation
@@ -72,15 +73,6 @@ enum OpenSourceLicenses {
             usage: String(localized: "Decodes AV1 video in software (used by FFmpeg)."),
             licenseFile: "dav1d-BSD-2-Clause",
             source: URL(string: "https://downloads.videolan.org/pub/videolan/dav1d/\(dav1dVersion)/dav1d-\(dav1dVersion).tar.xz")!
-        ),
-        OpenSourceComponent(
-            name: "Theater Player",
-            version: appVersion,
-            license: "MIT License",
-            copyright: "Copyright © 2024 Takumi Muraishi",
-            usage: String(localized: "The source code of this app itself."),
-            licenseFile: "TheaterPlayer-MIT",
-            source: repository
         )
     ]
 }

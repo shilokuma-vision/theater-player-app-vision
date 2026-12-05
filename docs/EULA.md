@@ -20,7 +20,7 @@ Theater Player 使用許諾契約
    - dav1d：BSD 2-Clause License
    本契約（Apple の標準使用許諾契約を含む）のいずれの条項も、これらのライセンスが利用者に与える権利を制限しません。これには、これらのソフトウェアを複製・改変・再配布する権利と、改変した FFmpeg を本アプリで使うためにデバッグを目的として本アプリを解析（リバースエンジニアリング）する権利を含みます。これらのソフトウェアについて、本契約とそのライセンスが食い違うときは、そのライセンスが優先します。
 
-3. 本アプリ自身のソースは MIT License で公開されています。各版のソース（本アプリ、FFmpeg を作るスクリプトとパッチ）と、FFmpeg・dav1d のソースの配布物は、次の場所から入手できます。本アプリの「ライセンス」の画面からも開けます。
+3. 本アプリ自身の著作権は Takumi Muraishi が持ち、すべての権利を留保します（© 2026 Takumi Muraishi. All rights reserved.）。ただし、FFmpeg の LGPL に従い、利用者は、受け取った版のソースを使って本アプリを自分のために改変し、改変した FFmpeg で作り直すことと、その改変のデバッグを目的として本アプリを解析することができます（ほかの人への配布は含みません。詳しくはリポジトリの LICENSE）。各版のソース（本アプリ、FFmpeg を作るスクリプトとパッチ）と、FFmpeg・dav1d のソースの配布物は、次の場所から入手できます。本アプリの「ライセンス」の画面からも開けます。
    https://github.com/shilokuma-vision/theater-player-app-vision/releases
 
 4. 本アプリについての問い合わせ：mrs1669.develop@gmail.com
@@ -36,7 +36,7 @@ Theater Player End User License Agreement
    - dav1d: BSD 2-Clause License
    Nothing in this agreement (including Apple's Licensed Application End User License Agreement) restricts the rights granted to you by these licenses, including the rights to copy, modify, and redistribute that software, and to reverse engineer this app for the purpose of debugging modifications that let it use a modified version of FFmpeg. Where this agreement conflicts with those licenses with respect to that software, those licenses prevail.
 
-3. The source code of this app is available under the MIT License. The source code of each version (this app, and the scripts and patches used to build FFmpeg) and the source distributions of FFmpeg and dav1d are available at:
+3. This app is Copyright (c) 2026 Takumi Muraishi. All rights reserved. However, as the LGPL of FFmpeg requires, you may use the source code of the version you received to modify this app for your own use and rebuild it with a modified version of FFmpeg, and you may reverse engineer this app for the purpose of debugging such modifications (this does not include distributing it to others; see LICENSE in the repository). The source code of each version (this app, and the scripts and patches used to build FFmpeg) and the source distributions of FFmpeg and dav1d are available at:
    https://github.com/shilokuma-vision/theater-player-app-vision/releases
    You can also open this location from the "ライセンス" (Licenses) screen in the app.
 

@@ -2,7 +2,7 @@
 //  LicensesView.swift
 //  TheaterPlayer
 //
-//  ライセンス（ライブラリのウィンドウから開く）。使っているオープンソースのソフトウェアと、この版のソースの入手先。
+//  ライセンス（ライブラリのウィンドウから開く）。アプリ自身の著作権表示と、使っているオープンソースのソフトウェア、この版のソースの入手先。
 //
 
 import SwiftUI
@@ -19,15 +19,32 @@ struct LicensesView: View {
                     Label("Support", systemImage: "questionmark.circle")
                 }
             }
+            // アプリ自身の著作権表示（All rights reserved。リポジトリの LICENSE）。表示は訳さずにそのまま出す
+            Section("Copyright") {
+                Text(verbatim: AppCopyright.notice)
+                    .font(.headline)
+                    .accessibilityIdentifier("licenses_copyright")
+                Text(
+                    """
+                    This app is not open source. Its source code is public, but you may not copy, modify, redistribute, \
+                    or submit the app or its source code to any app store without written permission from the copyright holder, \
+                    except as described below for FFmpeg. \
+                    The open source software below stays under its own licenses.
+                    """
+                )
+                .font(.callout)
+            }
+            // FFmpeg の LGPL 2.1 が求める表示。第 6 条の作り直しと解析の許可は、アプリが All rights reserved でも残す（LICENSE の「FFmpeg and the LGPL」）
             Section {
                 Text(
                     """
                     This app uses the following open source software. \
                     FFmpeg is distributed under the GNU Lesser General Public License version 2.1 or later \
                     and is statically linked into this app. \
+                    As that license requires, you may use the source code of this version to modify this app for your own use \
+                    and rebuild it with a modified FFmpeg, and reverse engineer this app to debug such modifications. \
                     The source code of this version (the app, and the scripts and patches that build FFmpeg) \
-                    and the source distributions of FFmpeg and dav1d are available from the GitHub release. \
-                    You can replace FFmpeg and rebuild this app.
+                    and the source distributions of FFmpeg and dav1d are available from the GitHub release.
                     """
                 )
                 .font(.callout)

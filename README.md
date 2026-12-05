@@ -324,7 +324,7 @@ API が無い・アカウントで一度だけ行うなど、ワークフロー�
 | [TheaterPlayer/Model](TheaterPlayer/Model) | 再生の状態（`PlayerModel`）・設定（`Preferences`）・最近の一覧（`RecentItems`） |
 | [TheaterPlayer/About](TheaterPlayer/About) | ライセンス（ライブラリのウィンドウのツールバーから開く）。使っているオープンソースのソフトウェアと、この版のソースの入手先 |
 | [TheaterPlayer/Resources/Theater](TheaterPlayer/Resources/Theater) | 映画館のモデル（`Theater.usdz`）と配置（`TheaterLayout.json`）。[Tools/Theater](Tools/Theater/README.md) のスクリプトが書く |
-| [TheaterPlayer/Resources/Licenses](TheaterPlayer/Resources/Licenses) | ライセンスの画面に出す全文（FFmpeg の LGPL 2.1・dav1d の BSD・このアプリの MIT） |
+| [TheaterPlayer/Resources/Licenses](TheaterPlayer/Resources/Licenses) | ライセンスの画面に出す全文（FFmpeg の LGPL 2.1・dav1d の BSD） |
 | [Packages/TheaterMedia](Packages/TheaterMedia) | 再生のエンジン。FFmpeg で開いてデコードし、映像は `AVSampleBufferVideoRenderer` へ、音声は映画館の音響処理へ。音の時計に映像を合わせる |
 | [Packages/TheaterCore](Packages/TheaterCore) | `CinemaAudio`（映画館の音響処理：系統への振り分け・アップミックス・ベースマネジメント・低音・リミッター・スピーカーへの輪のバッファ）と、`TheaterScene`（映画館の空間：照明の状態・座席の組み立て・マスキング・スクリーンの曲面）。macOS でもテストできる |
 | [Tools/Theater](Tools/Theater) | 映画館を作る Blender のスクリプトと、RealityKit で確かめる道具 |
@@ -432,10 +432,19 @@ nm -u /tmp/TheaterPlayer-Release/Build/Products/Release-xros/TheaterPlayer.app/T
 
 ## ライセンス
 
-- このアプリ：[MIT License](LICENSE)
-- FFmpeg：[LGPL 2.1 以降](https://ffmpeg.org/legal.html)（LGPL の構成。GPL・nonfree の部品は使いません）
-- dav1d：[BSD 2-Clause](https://code.videolan.org/videolan/dav1d/-/blob/master/COPYING)
-- Depth Anything V2 Small（Core ML 版）：[Apache 2.0](https://huggingface.co/apple/coreml-depth-anything-v2-small)。Mac の変換の道具だけが使い、アプリには入れません
+© 2026 Takumi Muraishi. All rights reserved. 詳しくは [LICENSE](LICENSE) を見てください。
+
+- リポジトリは public にしていますが、オープンソースではありません。ソースコード・映画館の 3D モデル・アイコン・App Store の掲載情報の複製、改変、再配布、ストアへの提出は、書面での許可がない限りできません（GitHub の利用規約が認める閲覧と fork と、下の FFmpeg の LGPL のための許可は除きます）
+- このリポジトリから作ったアプリの名前とアイコンを、ほかのアプリに使うこともできません
+- **FFmpeg の LGPL のための許可**：アプリは FFmpeg を静的にリンクしているので、LGPL 2.1 の第 6 条に合わせて、アプリを受け取った人には、その版のソースを使って自分のために改変し、差し替えた FFmpeg で作り直すことと、その改変のデバッグのための解析を許します。ほかの人への配布とストアへの提出は許しません
+- 第三者のものは、それぞれのライセンスのままです（下の一覧）。`scripts/ffmpeg/patches/` と `scripts/drc-test/` の FFmpeg へのパッチは、FFmpeg の改変なので LGPL 2.1 以降です
+- 2026 年 12 月 6 日にこの表示を入れる前の版（配信中の 1.0.0 のソースを含む）は MIT License でした。その許諾は当時の版には引き続き及びますが、この表示を入れた後に加えた内容・変えた内容には及びません
+
+| 第三者のもの | ライセンス | 使い方 |
+|---|---|---|
+| FFmpeg | [LGPL 2.1 以降](https://ffmpeg.org/legal.html)（LGPL の構成。GPL・nonfree の部品は使いません） | アプリに静的にリンク |
+| dav1d | [BSD 2-Clause](https://code.videolan.org/videolan/dav1d/-/blob/master/COPYING) | FFmpeg と一緒にアプリに静的にリンク |
+| Depth Anything V2 Small（Core ML 版） | [Apache 2.0](https://huggingface.co/apple/coreml-depth-anything-v2-small) | Mac の変換の道具だけが使い、アプリには入れません |
 
 ### FFmpeg（LGPL）の扱い
 
@@ -443,9 +452,9 @@ FFmpeg はアプリに静的にリンクしています。LGPL 2.1 の条件は�
 
 | LGPL 2.1 が求めること | このアプリでの対応 |
 |---|---|
-| FFmpeg を使っていること・LGPL であることを示し、ライセンスの全文を付ける | アプリの「ライセンス」の画面（ライブラリのウィンドウのツールバー）に、使い方・著作権・全文と、FFmpeg が about box に求める一文（"This software uses libraries from the FFmpeg project under the LGPLv2.1"）を出す |
+| FFmpeg を使っていること・LGPL であることを示し、ライセンスの全文を付ける | アプリの「ライセンス」の画面（ライブラリのウィンドウのツールバー）に、アプリの著作権表示と作り直しの許可に続けて、使い方・著作権・全文と、FFmpeg が about box に求める一文（"This software uses libraries from the FFmpeg project under the LGPLv2.1"）を出す |
 | 配ったバイナリと同じ FFmpeg のソースを渡す | 審査に出す版ごとに GitHub の Release を作り、FFmpeg・dav1d のソースの配布物を添付する。パッチとビルドのスクリプトは、その版のタグのリポジトリにある |
-| 利用者が FFmpeg を差し替えて作り直せる（第 6 条） | このアプリのソースをすべて公開しているので、差し替えた FFmpeg でビルドし直せる |
+| 利用者が FFmpeg を差し替えて作り直せる（第 6 条） | アプリのソースをすべて公開し、[LICENSE](LICENSE) の「FFmpeg and the LGPL」で、受け取った人が自分のために改変し、差し替えた FFmpeg で作り直すことと、そのための解析を許す（アプリ自身は All rights reserved だが、この許可は第 6 条が求める範囲で出す）。リポジトリを private にすると満たせなくなる |
 | 使用許諾契約で、改変とデバッグのための解析を禁じない・LGPL の権利を制限しない | [docs/EULA.md](docs/EULA.md) の使用許諾契約を、`Metadata/App Store` で App Store Connect に設定する（Apple の標準使用許諾契約を使い、オープンソースの部品のライセンスを優先させる） |
 
 ### 審査に出すときにすること

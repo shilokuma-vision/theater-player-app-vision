@@ -1661,6 +1661,47 @@
         }
       }
     },
+    "Copyright" : {
+      "comment" : "Section title for the app's copyright notice (Licenses screen).",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Urheberrecht"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Droits d’auteur"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "著作権"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "저작권"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "版权"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "著作權"
+          }
+        }
+      }
+    },
     "Couldn’t get ready to play." : {
       "localizations" : {
         "de" : {
@@ -5837,46 +5878,6 @@
         }
       }
     },
-    "The source code of this app itself." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Der Quellcode dieser App selbst."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le code source de cette app."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "このアプリ自身のソースです。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 앱 자체의 소스 코드입니다."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "此 App 本身的源代码。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "此 App 本身的原始碼。"
-          }
-        }
-      }
-    },
     "Theater" : {
       "comment" : "Option that matches a real movie theater (lighting preset or dynamic range).",
       "localizations" : {
@@ -5999,42 +6000,84 @@
         }
       }
     },
-    "This app uses the following open source software. FFmpeg is distributed under the GNU Lesser General Public License version 2.1 or later and is statically linked into this app. The source code of this version (the app, and the scripts and patches that build FFmpeg) and the source distributions of FFmpeg and dav1d are available from the GitHub release. You can replace FFmpeg and rebuild this app." : {
+    "This app is not open source. Its source code is public, but you may not copy, modify, redistribute, or submit the app or its source code to any app store without written permission from the copyright holder, except as described below for FFmpeg. The open source software below stays under its own licenses." : {
+      "comment" : "Explanation under the app's copyright notice (Licenses screen).",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese App verwendet die folgende Open-Source-Software. FFmpeg wird unter der GNU Lesser General Public License Version 2.1 oder neuer vertrieben und ist statisch in diese App gelinkt. Der Quellcode dieser Version (die App sowie die Skripte und Patches, mit denen FFmpeg erstellt wird) und die Quelldistributionen von FFmpeg und dav1d sind im GitHub-Release erhältlich. Du kannst FFmpeg ersetzen und diese App neu erstellen."
+            "value" : "Diese App ist keine Open-Source-Software. Ihr Quellcode ist öffentlich, aber ohne schriftliche Genehmigung des Urheberrechtsinhabers darfst du die App oder ihren Quellcode weder kopieren, ändern, weiterverbreiten noch in einem App Store einreichen – ausgenommen die unten für FFmpeg beschriebenen Rechte. Die unten aufgeführte Open-Source-Software unterliegt weiterhin ihren eigenen Lizenzen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cette app utilise les logiciels open source suivants. FFmpeg est distribué sous la GNU Lesser General Public License version 2.1 ou ultérieure et est lié statiquement à cette app. Le code source de cette version (l’app, ainsi que les scripts et les correctifs qui servent à compiler FFmpeg) et les distributions source de FFmpeg et de dav1d sont disponibles dans la release publiée sur GitHub. Vous pouvez remplacer FFmpeg et recompiler cette app."
+            "value" : "Cette app n’est pas open source. Son code source est public, mais vous ne pouvez pas copier, modifier, redistribuer l’app ou son code source, ni les soumettre à un App Store, sans l’autorisation écrite du titulaire des droits d’auteur, sauf dans les cas décrits ci-dessous pour FFmpeg. Les logiciels open source ci-dessous restent soumis à leurs propres licences."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このアプリは、次のオープンソースのソフトウェアを使っています。FFmpeg は GNU Lesser General Public License 2.1 以降で配布されており、このアプリに静的にリンクしています。この版のソース（アプリ・FFmpeg を作るスクリプトとパッチ）と、FFmpeg・dav1d のソースの配布物は、GitHub の Release から入手できます。FFmpeg を差し替えて、このアプリを作り直すことができます。"
+            "value" : "このアプリはオープンソースではありません。ソースは公開していますが、アプリとソースの複製・改変・再配布・ストアへの提出は、下の FFmpeg のための許可を除き、著作権者の書面での許可が無ければできません。下のオープンソースのソフトウェアは、それぞれのライセンスのままです。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 앱은 다음 오픈 소스 소프트웨어를 사용합니다. FFmpeg은 GNU Lesser General Public License 버전 2.1 이상에 따라 배포되며 이 앱에 정적으로 링크되어 있습니다. 이 버전의 소스 코드(앱, 그리고 FFmpeg을 빌드하는 스크립트 및 패치)와 FFmpeg 및 dav1d의 소스 배포본은 GitHub 릴리스에서 받을 수 있습니다. FFmpeg을 교체하여 이 앱을 다시 빌드할 수 있습니다."
+            "value" : "이 앱은 오픈 소스가 아닙니다. 소스 코드는 공개되어 있지만, 아래의 FFmpeg에 관한 허락을 제외하고 저작권자의 서면 허락 없이 앱이나 소스 코드를 복제, 수정, 재배포하거나 앱 스토어에 제출할 수 없습니다. 아래의 오픈 소스 소프트웨어에는 각각의 라이선스가 그대로 적용됩니다."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此 App 使用了以下开源软件。FFmpeg 依据 GNU Lesser General Public License 2.1 版或更高版本分发，并静态链接到此 App 中。此版本的源代码（App 本身，以及用于构建 FFmpeg 的脚本和补丁）以及 FFmpeg 和 dav1d 的源代码分发包，均可从 GitHub 的 Release 页面获取。你可以替换 FFmpeg 并重新构建此 App。"
+            "value" : "此 App 不是开源软件。其源代码虽然公开，但除下文针对 FFmpeg 的许可外，未经著作权人书面许可，不得复制、修改、再分发此 App 或其源代码，也不得将其提交到任何 App Store。下列开源软件仍适用其各自的许可证。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此 App 使用下列開放原始碼軟體。FFmpeg 依據 GNU Lesser General Public License 2.1 版或更新版本發佈，並靜態連結至此 App。此版本的原始碼（App 本身，以及用來建置 FFmpeg 的腳本和修補程式），以及 FFmpeg 和 dav1d 的原始碼發行套件，都可以從 GitHub 的 Release 取得。你可以替換 FFmpeg 並重新建置此 App。"
+            "value" : "此 App 並非開放原始碼軟體。其原始碼雖然公開，但除下文針對 FFmpeg 的許可外，未經著作權人書面許可，不得複製、修改、再散布此 App 或其原始碼，也不得將其提交至任何 App Store。下列開放原始碼軟體仍適用其各自的授權條款。"
+          }
+        }
+      }
+    },
+    "This app uses the following open source software. FFmpeg is distributed under the GNU Lesser General Public License version 2.1 or later and is statically linked into this app. As that license requires, you may use the source code of this version to modify this app for your own use and rebuild it with a modified FFmpeg, and reverse engineer this app to debug such modifications. The source code of this version (the app, and the scripts and patches that build FFmpeg) and the source distributions of FFmpeg and dav1d are available from the GitHub release." : {
+      "comment" : "Explanation of the open source software and the LGPL permissions (Licenses screen).",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese App verwendet die folgende Open-Source-Software. FFmpeg wird unter der GNU Lesser General Public License Version 2.1 oder neuer vertrieben und ist statisch in diese App gelinkt. Wie diese Lizenz es verlangt, darfst du den Quellcode dieser Version verwenden, um diese App für deinen eigenen Gebrauch zu ändern und mit einem geänderten FFmpeg neu zu erstellen, und diese App zum Debuggen solcher Änderungen zurückentwickeln. Der Quellcode dieser Version (die App sowie die Skripte und Patches, mit denen FFmpeg erstellt wird) und die Quelldistributionen von FFmpeg und dav1d sind im GitHub-Release erhältlich."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette app utilise les logiciels open source suivants. FFmpeg est distribué sous la GNU Lesser General Public License version 2.1 ou ultérieure et est lié statiquement à cette app. Comme l’exige cette licence, vous pouvez utiliser le code source de cette version pour modifier cette app pour votre propre usage et la recompiler avec une version modifiée de FFmpeg, ainsi que procéder à l’ingénierie inverse de cette app pour déboguer ces modifications. Le code source de cette version (l’app, ainsi que les scripts et les correctifs qui servent à compiler FFmpeg) et les distributions source de FFmpeg et de dav1d sont disponibles dans la release publiée sur GitHub."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このアプリは、次のオープンソースのソフトウェアを使っています。FFmpeg は GNU Lesser General Public License 2.1 以降で配布されており、このアプリに静的にリンクしています。このライセンスに従い、この版のソースを使って、このアプリを自分のために改変し、改変した FFmpeg で作り直すことと、その改変のデバッグのためにこのアプリを解析することができます。この版のソース（アプリ・FFmpeg を作るスクリプトとパッチ）と、FFmpeg・dav1d のソースの配布物は、GitHub の Release から入手できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 앱은 다음 오픈 소스 소프트웨어를 사용합니다. FFmpeg은 GNU Lesser General Public License 버전 2.1 이상에 따라 배포되며 이 앱에 정적으로 링크되어 있습니다. 이 라이선스에 따라, 이 버전의 소스 코드를 사용해 이 앱을 자신의 사용을 위해 수정하고 수정한 FFmpeg으로 다시 빌드할 수 있으며, 그러한 수정을 디버깅하기 위해 이 앱을 리버스 엔지니어링할 수 있습니다. 이 버전의 소스 코드(앱, 그리고 FFmpeg을 빌드하는 스크립트 및 패치)와 FFmpeg 및 dav1d의 소스 배포본은 GitHub 릴리스에서 받을 수 있습니다."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 App 使用了以下开源软件。FFmpeg 依据 GNU Lesser General Public License 2.1 版或更高版本分发，并静态链接到此 App 中。根据该许可证，你可以使用此版本的源代码，为自己的使用修改此 App 并用修改后的 FFmpeg 重新构建，也可以为调试这些修改而对此 App 进行逆向工程。此版本的源代码（App 本身，以及用于构建 FFmpeg 的脚本和补丁）以及 FFmpeg 和 dav1d 的源代码分发包，均可从 GitHub 的 Release 页面获取。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 App 使用下列開放原始碼軟體。FFmpeg 依據 GNU Lesser General Public License 2.1 版或更新版本發佈，並靜態連結至此 App。依據該授權條款，你可以使用此版本的原始碼，為自己的使用修改此 App 並以修改後的 FFmpeg 重新建置，也可以為了除錯這些修改而對此 App 進行逆向工程。此版本的原始碼（App 本身，以及用來建置 FFmpeg 的腳本和修補程式），以及 FFmpeg 和 dav1d 的原始碼發行套件，都可以從 GitHub 的 Release 取得。"
           }
         }
       }
